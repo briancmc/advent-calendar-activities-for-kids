@@ -1,0 +1,25 @@
+0|Decorate Christmas tree and put up decorations
+1|Colour Christmas decorations
+2|Read a Christmas story
+3|Bake Christmas muffins
+4|Christmas movie night with popcorn
+5|Donate food to charity
+6|Festive scavenger hunt
+7|Family game night
+8|Christmas bath bomb night
+9|Colour Christmas pictures
+10|Write Christmas cards
+11|Hot chocolate bar
+12|Visit Santa
+13|Christmas market
+14|Make our pizza night
+15|Family puzzle night
+16|Make Christmas lanterns
+17|It’s ‘Ice Cream Factory Night’!
+18|Family Cinema at home with burgers and treats
+19|Bake Nutella Christmas tree
+20|Have a living room floor picnic by the Christmas tree
+21|Christmas pancakes for dinner
+22|Bake Christmas cookies
+24|Merry Christmas!
+23|Leave milk and cookies for Santa
